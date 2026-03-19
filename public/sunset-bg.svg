@@ -1,0 +1,68 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1200" fill="#020202"/>
+  <g opacity="0.9">
+    <circle cx="1510" cy="78" r="1.4" fill="#F5F5F5"/>
+    <circle cx="1210" cy="184" r="1.8" fill="#FAFAFA"/>
+    <circle cx="837" cy="392" r="2.8" fill="#FFFFFF"/>
+    <circle cx="112" cy="142" r="1.2" fill="#E5E5E5"/>
+    <circle cx="1378" cy="546" r="1.1" fill="#D4D4D4"/>
+    <circle cx="680" cy="486" r="0.9" fill="#D4D4D4"/>
+    <circle cx="94" cy="728" r="1.1" fill="#D4D4D4"/>
+  </g>
+  <g filter="url(#moonGlow)">
+    <path d="M742 241C728 264 699 277 672 272C688 286 712 292 734 287C756 282 775 266 785 244C772 250 756 250 742 241Z" fill="#FAFAFA"/>
+  </g>
+  <circle cx="836" cy="392" r="24" fill="url(#starBurst)"/>
+  <g opacity="0.7">
+    <path d="M837 326V458" stroke="url(#flareVertical)" stroke-width="2"/>
+    <path d="M771 392H903" stroke="url(#flareHorizontal)" stroke-width="2"/>
+    <path d="M789 344L885 440" stroke="url(#flareDiagA)" stroke-width="1.6"/>
+    <path d="M885 344L789 440" stroke="url(#flareDiagB)" stroke-width="1.6"/>
+  </g>
+  <path d="M0 712C284 701 536 695 800 695C1051 695 1322 701 1600 718V1200H0V712Z" fill="url(#horizonGlow)"/>
+  <path d="M0 724C278 715 531 711 800 711C1074 711 1337 717 1600 730V1200H0V724Z" fill="#0B0B0B"/>
+  <path d="M0 803C198 771 406 759 607 778C727 790 781 820 903 822C1107 826 1328 782 1600 768V1200H0V803Z" fill="#121212"/>
+  <path d="M0 868C167 844 296 832 456 845C630 860 745 896 917 897C1084 898 1231 863 1407 854C1481 851 1546 852 1600 857V1200H0V868Z" fill="#171717"/>
+  <path d="M0 969C138 944 291 935 432 950C602 968 710 1005 884 1007C1094 1009 1263 954 1472 942C1519 939 1562 940 1600 944V1200H0V969Z" fill="#1D1D1D"/>
+  <g opacity="0.35">
+    <ellipse cx="1180" cy="859" rx="214" ry="58" fill="#2A2A2A"/>
+    <ellipse cx="438" cy="932" rx="182" ry="52" fill="#262626"/>
+    <ellipse cx="972" cy="1015" rx="146" ry="41" fill="#242424"/>
+  </g>
+  <defs>
+    <filter id="moonGlow" x="650" y="219" width="157" height="91" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="4" result="effect1_foregroundBlur_0_1"/>
+    </filter>
+    <radialGradient id="starBurst" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(836 392) rotate(90) scale(24)">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.35" stop-color="#FAFAFA"/>
+      <stop offset="1" stop-color="#FAFAFA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flareVertical" x1="837" y1="326" x2="837" y2="458" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="flareHorizontal" x1="771" y1="392" x2="903" y2="392" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="flareDiagA" x1="789" y1="344" x2="885" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="flareDiagB" x1="885" y1="344" x2="789" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="horizonGlow" x1="800" y1="695" x2="800" y2="793" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E5E5E5" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#E5E5E5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>
